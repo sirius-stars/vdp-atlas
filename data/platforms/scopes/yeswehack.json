@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "platform": "yeswehack",
-  "synced_at": "2026-12-29",
+  "synced_at": "2026-12-30",
   "scopes": {
     "ywh-atg-public-bug-bounty-program": {
       "in_scope": [
@@ -237,6 +237,24 @@
       "out_of_scope": [
         {
           "target": "All domains or subdomains not listed in the above list of 'Scopes'",
+          "type": "other"
+        }
+      ]
+    },
+    "ywh-cybermalveillance-gouv-fr-sensibilization-prevention-and-support-in-terms-of-cybersecurity": {
+      "in_scope": [
+        {
+          "target": "https://pprd.cybermalveillance.gouv.fr",
+          "type": "web-application"
+        }
+      ],
+      "out_of_scope": [
+        {
+          "target": "Anything that is not explicitely listed in scope section",
+          "type": "other"
+        },
+        {
+          "target": "https://www.cybermalveillance.gouv.fr",
           "type": "other"
         }
       ]
@@ -1855,44 +1873,6 @@
       "out_of_scope": [
         {
           "target": "Testing is only authorized on the targets listed as in scope. Any domain/property of Kiteworks not listed in the targets section is out of scope. This includes any/all subdomains not listed above. If you happen to identify a security vulnerability on a target that is not in scope, but it demonstrably belongs to Kiteworks, you can report it here. However, be aware that it is ineligible for rewards or points-based compensation.",
-          "type": "other"
-        }
-      ]
-    },
-    "ywh-louis-vuitton-malletier-public-bug-bounty-program": {
-      "in_scope": [
-        {
-          "target": "*.api.louisvuitton.com",
-          "type": "api"
-        },
-        {
-          "target": "https://[it | fr | us | sg | …].louisvuitton.com",
-          "type": "web-application"
-        },
-        {
-          "target": "https://appgallery.huawei.com/#/app/C102099703?locale=zh_CN&source=appshare&subsource=C102099703",
-          "type": "mobile-application"
-        },
-        {
-          "target": "https://apps.apple.com/fr/app/louis-vuitton-city-guide/id1014618396",
-          "type": "mobile-application-ios"
-        },
-        {
-          "target": "https://apps.apple.com/fr/app/louis-vuitton/id709101942",
-          "type": "mobile-application-ios"
-        },
-        {
-          "target": "https://play.google.com/store/apps/details?id=com.vuitton.android&hl=fr&gl=US",
-          "type": "mobile-application-android"
-        }
-      ],
-      "out_of_scope": [
-        {
-          "target": "*.louisvuitton.com",
-          "type": "other"
-        },
-        {
-          "target": "All domains, subdomains or assets not listed in the above list of 'Scopes' must be considered as out of the scope of this program",
           "type": "other"
         }
       ]

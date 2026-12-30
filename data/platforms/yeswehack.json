@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "platform": "yeswehack",
-  "synced_at": "2026-12-29",
+  "synced_at": "2026-12-30",
   "programs": [
     {
       "id": "ywh-atg-public-bug-bounty-program",
@@ -151,6 +151,36 @@
         "gift": false,
         "hall_of_fame": true,
         "last_update_at": "2026-11-05T09:33:12Z"
+      }
+    },
+    {
+      "id": "ywh-cybermalveillance-gouv-fr-sensibilization-prevention-and-support-in-terms-of-cybersecurity",
+      "platform": "yeswehack",
+      "name": "Cybermalveillance.gouv.fr  - sensibilization, prevention and support in terms of cybersecurity",
+      "program_url": "https://yeswehack.com/programs/cybermalveillance-gouv-fr-sensibilization-prevention-and-support-in-terms-of-cybersecurity",
+      "website": null,
+      "country_code": "FR",
+      "country_basis": "platform",
+      "org_type": "government",
+      "offers_bounties": true,
+      "reward_min": 50,
+      "reward_max": 2000,
+      "reward_currency": "EUR",
+      "safe_harbor": "unknown",
+      "scope_in_count": 1,
+      "scope_out_count": 2,
+      "submission_state": "open",
+      "managed": false,
+      "platform_data": {
+        "slug": "cybermalveillance-gouv-fr-sensibilization-prevention-and-support-in-terms-of-cybersecurity",
+        "business_unit_name": "CYBERMALVEILLANCE.GOUV.FR",
+        "business_unit_slug": "acyma",
+        "business_unit_currency": "EUR",
+        "country": "FR",
+        "activity_area": "Tech - Other",
+        "gift": false,
+        "hall_of_fame": true,
+        "last_update_at": "2026-12-30T13:35:44Z"
       }
     },
     {
@@ -630,7 +660,7 @@
         "activity_area": "Tech - Other",
         "gift": false,
         "hall_of_fame": true,
-        "last_update_at": "2026-12-21T08:42:21Z"
+        "last_update_at": "2026-12-30T17:26:55Z"
       }
     },
     {
@@ -661,36 +691,6 @@
         "gift": false,
         "hall_of_fame": true,
         "last_update_at": "2026-12-15T14:16:01Z"
-      }
-    },
-    {
-      "id": "ywh-louis-vuitton-malletier-public-bug-bounty-program",
-      "platform": "yeswehack",
-      "name": "Louis Vuitton Malletier - Public Bug Bounty Program",
-      "program_url": "https://yeswehack.com/programs/louis-vuitton-malletier-public-bug-bounty-program",
-      "website": null,
-      "country_code": "FR",
-      "country_basis": "platform",
-      "org_type": "unknown",
-      "offers_bounties": true,
-      "reward_min": 50,
-      "reward_max": 3000,
-      "reward_currency": "EUR",
-      "safe_harbor": "unknown",
-      "scope_in_count": 6,
-      "scope_out_count": 2,
-      "submission_state": "open",
-      "managed": false,
-      "platform_data": {
-        "slug": "louis-vuitton-malletier-public-bug-bounty-program",
-        "business_unit_name": "Louis Vuitton Malletier",
-        "business_unit_slug": "louis-vuitton-malletier",
-        "business_unit_currency": "EUR",
-        "country": "FR",
-        "activity_area": "Retail",
-        "gift": false,
-        "hall_of_fame": true,
-        "last_update_at": "2026-12-17T16:22:44Z"
       }
     },
     {

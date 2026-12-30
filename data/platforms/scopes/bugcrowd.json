@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "platform": "bugcrowd",
-  "synced_at": "2026-12-29",
+  "synced_at": "2026-12-30",
   "scopes": {
     "bc-abinbev-vdp": {
       "in_scope": [
@@ -11826,16 +11826,6 @@
           "group_index": 0
         },
         {
-          "target": "https://marketplace.atlassian.com/apps/1216661/actionableagile-for-jira-agile-metrics?hosting=server",
-          "type": "other",
-          "group_index": 0
-        },
-        {
-          "target": "https://marketplace.atlassian.com/apps/1216661/actionableagile-for-jira-agile-metrics?hosting=server&tab=overview",
-          "type": "other",
-          "group_index": 0
-        },
-        {
           "target": "https://marketplace.atlassian.com/apps/1220160/issue-analyzer-for-jira?hosting=cloud&tab=overview",
           "type": "website",
           "group_index": 0
@@ -11847,11 +11837,6 @@
         },
         {
           "target": "https://marketplace.atlassian.com/apps/1224766/portfolio-forecaster?hosting=datacenter&tab=overview",
-          "type": "website",
-          "group_index": 0
-        },
-        {
-          "target": "https://marketplace.atlassian.com/apps/1227773/klar-issue-refinement-for-jira?hosting=cloud&tab=overview",
           "type": "website",
           "group_index": 0
         }
@@ -27370,12 +27355,12 @@
     "bc-roobet-vdp": {
       "in_scope": [
         {
-          "target": "*.roobet.com",
+          "target": "████████████",
           "type": "website",
           "group_index": 0
         },
         {
-          "target": "https://roobet.com/",
+          "target": "███████████████████",
           "type": "website",
           "group_index": 0
         }

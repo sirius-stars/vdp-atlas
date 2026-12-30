@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "platform": "intigriti",
-  "synced_at": "2026-12-29",
+  "synced_at": "2026-12-30",
   "programs": [
     {
       "id": "ig-adac-adacvulnerabilitydisclosureprogram",
@@ -60,37 +60,7 @@
         "tac_required": false,
         "two_factor_required": false,
         "min_bounty_currency": "EUR",
-        "scope_updated_at": "2026-08-06T16:02:55Z"
-      }
-    },
-    {
-      "id": "ig-allegro-allegrobugbounty",
-      "platform": "intigriti",
-      "name": "Allegro",
-      "program_url": "https://www.intigriti.com/programs/allegro/allegrobugbounty/detail",
-      "website": null,
-      "country_code": "PL",
-      "country_basis": "domain",
-      "org_type": "unknown",
-      "offers_bounties": true,
-      "reward_min": 100,
-      "reward_max": 4000,
-      "reward_currency": "EUR",
-      "safe_harbor": "unknown",
-      "scope_in_count": 3,
-      "scope_out_count": 5,
-      "submission_state": "open",
-      "managed": false,
-      "platform_data": {
-        "company_handle": "allegro",
-        "handle": "allegrobugbounty",
-        "native_id": "badcb3b0-34be-4bd1-9186-7678aa5b5d17",
-        "status": "open",
-        "confidentiality_level": "public",
-        "tac_required": false,
-        "two_factor_required": false,
-        "min_bounty_currency": "EUR",
-        "scope_updated_at": "2024-06-04T11:51:13Z"
+        "scope_updated_at": "2026-12-30T17:16:59Z"
       }
     },
     {
@@ -1684,6 +1654,36 @@
       }
     },
     {
+      "id": "ig-heretechnologies-heretechnologies",
+      "platform": "intigriti",
+      "name": "Here Technologies",
+      "program_url": "https://www.intigriti.com/programs/heretechnologies/heretechnologies/detail",
+      "website": null,
+      "country_code": "GLOBAL",
+      "country_basis": "domain",
+      "org_type": "unknown",
+      "offers_bounties": true,
+      "reward_min": null,
+      "reward_max": 2000,
+      "reward_currency": "EUR",
+      "safe_harbor": "stated",
+      "scope_in_count": 25,
+      "scope_out_count": 0,
+      "submission_state": "open",
+      "managed": false,
+      "platform_data": {
+        "company_handle": "heretechnologies",
+        "handle": "heretechnologies",
+        "native_id": "e85b4b33-7785-43b5-a5aa-5bcd226688b4",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "EUR",
+        "scope_updated_at": "2026-11-19T14:13:29Z"
+      }
+    },
+    {
       "id": "ig-hex-hex",
       "platform": "intigriti",
       "name": "Hex Vulnerability Disclosure Program",
@@ -2104,36 +2104,6 @@
       }
     },
     {
-      "id": "ig-lansweeper-lansweeper1",
-      "platform": "intigriti",
-      "name": "Lansweeper Bug Bounty Program",
-      "program_url": "https://www.intigriti.com/programs/lansweeper/lansweeper1/detail",
-      "website": null,
-      "country_code": "GLOBAL",
-      "country_basis": "domain",
-      "org_type": "unknown",
-      "offers_bounties": true,
-      "reward_min": 50,
-      "reward_max": 2000,
-      "reward_currency": "EUR",
-      "safe_harbor": "stated",
-      "scope_in_count": 11,
-      "scope_out_count": 6,
-      "submission_state": "open",
-      "managed": false,
-      "platform_data": {
-        "company_handle": "lansweeper",
-        "handle": "lansweeper1",
-        "native_id": "06ea3a06-58d5-4173-af0e-c2f1f98714c6",
-        "status": "open",
-        "confidentiality_level": "public",
-        "tac_required": false,
-        "two_factor_required": false,
-        "min_bounty_currency": "EUR",
-        "scope_updated_at": "2026-09-01T13:59:32Z"
-      }
-    },
-    {
       "id": "ig-liferay-liferay-vdp",
       "platform": "intigriti",
       "name": "Liferay VDP",
@@ -2221,6 +2191,36 @@
         "two_factor_required": false,
         "min_bounty_currency": "EUR",
         "scope_updated_at": "2026-08-26T07:38:54Z"
+      }
+    },
+    {
+      "id": "ig-monzobank-monzopublicbugbountyprogram",
+      "platform": "intigriti",
+      "name": "Monzo Public Bug Bounty Program",
+      "program_url": "https://www.intigriti.com/programs/monzobank/monzopublicbugbountyprogram/detail",
+      "website": null,
+      "country_code": "GLOBAL",
+      "country_basis": "domain",
+      "org_type": "unknown",
+      "offers_bounties": true,
+      "reward_min": 50,
+      "reward_max": 12500,
+      "reward_currency": "GBP",
+      "safe_harbor": "stated",
+      "scope_in_count": 6,
+      "scope_out_count": 7,
+      "submission_state": "open",
+      "managed": false,
+      "platform_data": {
+        "company_handle": "monzobank",
+        "handle": "monzopublicbugbountyprogram",
+        "native_id": "23f5d877-7948-4740-830c-393e66753fc4",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "GBP",
+        "scope_updated_at": "2025-07-28T12:15:36Z"
       }
     },
     {
@@ -2581,6 +2581,36 @@
         "two_factor_required": false,
         "min_bounty_currency": "EUR",
         "scope_updated_at": "2026-07-02T07:11:47Z"
+      }
+    },
+    {
+      "id": "ig-posti-postibugbounty",
+      "platform": "intigriti",
+      "name": "Posti Bug Bounty ",
+      "program_url": "https://www.intigriti.com/programs/posti/postibugbounty/detail",
+      "website": null,
+      "country_code": "FI",
+      "country_basis": "domain",
+      "org_type": "unknown",
+      "offers_bounties": true,
+      "reward_min": 100,
+      "reward_max": 2000,
+      "reward_currency": "EUR",
+      "safe_harbor": "stated",
+      "scope_in_count": 50,
+      "scope_out_count": 2,
+      "submission_state": "open",
+      "managed": false,
+      "platform_data": {
+        "company_handle": "posti",
+        "handle": "postibugbounty",
+        "native_id": "6c8455c8-66b7-4360-bc6d-45b854c6fa85",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "EUR",
+        "scope_updated_at": "2026-11-17T13:34:49Z"
       }
     },
     {
@@ -3241,6 +3271,36 @@
         "two_factor_required": false,
         "min_bounty_currency": "USD",
         "scope_updated_at": "2026-01-15T13:38:16Z"
+      }
+    },
+    {
+      "id": "ig-tomorrowland-tomorrowland",
+      "platform": "intigriti",
+      "name": "Tomorrowland",
+      "program_url": "https://www.intigriti.com/programs/tomorrowland/tomorrowland/detail",
+      "website": null,
+      "country_code": "GLOBAL",
+      "country_basis": "domain",
+      "org_type": "unknown",
+      "offers_bounties": true,
+      "reward_min": null,
+      "reward_max": 2500,
+      "reward_currency": "EUR",
+      "safe_harbor": "stated",
+      "scope_in_count": 22,
+      "scope_out_count": 0,
+      "submission_state": "open",
+      "managed": false,
+      "platform_data": {
+        "company_handle": "tomorrowland",
+        "handle": "tomorrowland",
+        "native_id": "2e52d6d3-da18-467f-836e-7a22b82bef5f",
+        "status": "open",
+        "confidentiality_level": "public",
+        "tac_required": false,
+        "two_factor_required": false,
+        "min_bounty_currency": "EUR",
+        "scope_updated_at": "2025-06-16T12:07:25Z"
       }
     },
     {

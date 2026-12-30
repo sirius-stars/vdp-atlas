@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "platform": "bugcrowd",
-  "synced_at": "2026-12-29",
+  "synced_at": "2026-12-30",
   "programs": [
     {
       "id": "bc-abinbev-vdp",
@@ -7405,7 +7405,7 @@
       "reward_max": 1500,
       "reward_currency": "USD",
       "safe_harbor": "partial",
-      "scope_in_count": 11,
+      "scope_in_count": 8,
       "scope_out_count": 2,
       "submission_state": "open",
       "managed": true,
@@ -18228,7 +18228,7 @@
       "safe_harbor": "stated",
       "scope_in_count": 2,
       "scope_out_count": 0,
-      "submission_state": "open",
+      "submission_state": "paused",
       "managed": true,
       "platform_data": {
         "slug": "roobet-vdp",

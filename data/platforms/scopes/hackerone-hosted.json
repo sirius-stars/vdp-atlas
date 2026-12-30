@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "platform": "hackerone-hosted",
-  "synced_at": "2026-12-29",
+  "synced_at": "2026-12-30",
   "scopes": {
     "h1-hosted-100485": {
       "in_scope": [
@@ -2921,11 +2921,6 @@
         },
         {
           "target": "*.teroson.*",
-          "type": "wildcard",
-          "eligible_for_bounty": false
-        },
-        {
-          "target": "*.the-academyofhair.com",
           "type": "wildcard",
           "eligible_for_bounty": false
         },
@@ -239199,6 +239194,11 @@
         {
           "target": "forums.newworld.com",
           "type": "url",
+          "eligible_for_bounty": false
+        },
+        {
+          "target": "http://github.com/aws-bench/*",
+          "type": "wildcard",
           "eligible_for_bounty": false
         },
         {
